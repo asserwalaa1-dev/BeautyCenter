@@ -1,0 +1,151 @@
+@import url("https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --primary-color: #c58b91;
+  --primary-dark: #a96f77;
+  --secondary-color: #ead8d5;
+  --background-color: #faf6f2;
+  --text-color: #38302f;
+  --accent-color: #b99a65;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Cairo", sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+.btn-book {
+  background-color: var(--primary-color);
+  color: #fff;
+  border: 1px solid var(--primary-color);
+  border-radius: 50px;
+  padding: 10px 24px;
+  transition: 0.3s ease;
+}
+
+.btn-book:hover {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+  color: #fff;
+}
+
+.btn-outline-book {
+  color: var(--primary-dark);
+  border: 1px solid var(--primary-color);
+  border-radius: 50px;
+  padding: 10px 24px;
+  transition: 0.3s ease;
+}
+
+.btn-outline-book:hover {
+  background-color: var(--primary-color);
+  color: #fff;
+}
+
+.card {
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+img {
+  max-width: 100%;
+}
+
+.navbar {
+  z-index: 1000;
+}
+
+.brand-icon {
+  color: var(--primary-color);
+  font-size: 28px;
+}
+
+.navbar-brand {
+  color: var(--text-color);
+  font-size: 21px;
+}
+
+.navbar-brand:hover {
+  color: var(--primary-dark);
+}
+
+.nav-link {
+  color: var(--text-color);
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--primary-dark);
+}
+
+.navbar-toggler {
+  border-color: var(--secondary-color);
+}
+
+.navbar-toggler:focus {
+  box-shadow: 0 0 0 0.2rem rgba(197, 139, 145, 0.2);
+}
+
+@media (max-width: 991px) {
+  .navbar-nav {
+    padding-top: 15px;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 10px 0;
+  }
+}
+/* Services Slider on Small Screens */
+@media (max-width: 991.98px) {
+  .services-slider {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 15px;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .services-slider > div {
+    flex: 0 0 85%;
+    max-width: 85%;
+    scroll-snap-align: start;
+  }
+
+  .services-slider::-webkit-scrollbar {
+    height: 5px;
+  }
+
+  .services-slider::-webkit-scrollbar-thumb {
+    background-color: #c58b91;
+    border-radius: 10px;
+  }
+}
